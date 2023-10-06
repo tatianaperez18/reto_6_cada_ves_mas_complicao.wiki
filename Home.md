@@ -325,3 +325,6 @@ para instalar pip se utiliza el siguiente comando:
 ```pseudocode
 pip install [nombre_del_módulo]
 ```
+
+Referencia 
+* Pip en la documentación oficial de Python: https://docs.python.org/3/installing/
